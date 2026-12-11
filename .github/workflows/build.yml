@@ -1,4 +1,4 @@
-name: Build APK
+name: Build haiauto APK
 on:
   workflow_dispatch:
   push:
